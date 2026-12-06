@@ -539,3 +539,161 @@ button {
         transition-duration: .01ms !important;
     }
 }
+
+
+/* =========================================
+   INQUIRY FORM
+========================================= */
+
+.inquiry-message {
+    align-items: flex-start;
+}
+
+.inquiry-form-card {
+    width: 100%;
+    max-width: 460px;
+    box-sizing: border-box;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #1e293b;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.inquiry-form-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.inquiry-form-card > p {
+    margin: 0 0 20px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM LAYOUT */
+
+.inquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT FIELDS */
+
+.inquiry-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.inquiry-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inquiry-input::placeholder {
+    color: #94a3b8;
+}
+
+.inquiry-input:focus {
+    outline: none;
+    border-color: #64748b;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.12);
+}
+
+.inquiry-input textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* SUBMIT BUTTON */
+
+.inquiry-submit {
+    width: 100%;
+    padding: 13px 16px;
+    margin-top: 4px;
+    border: none;
+    border-radius: 8px;
+    background: #1e293b;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.inquiry-submit:hover {
+    background: #334155;
+}
+
+.inquiry-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* STATUS AND FEEDBACK */
+
+.inquiry-status {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.inquiry-status.error {
+    color: #dc2626;
+}
+
+.inquiry-success {
+    margin: 0;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* SPAM PROTECTION FIELD */
+
+.inquiry-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .inquiry-form-card {
+        max-width: 100%;
+        padding: 17px;
+    }
+
+    .inquiry-form-card h3 {
+        font-size: 17px;
+    }
+
+    .inquiry-input {
+        font-size: 16px;
+    }
+}
+
